@@ -1,7 +1,7 @@
 ---
 title: "7 Security Tips to Protect Your Account After Recovery"
 date: "2026-03-01"
-category: "Security Tips"
+category: "Account Recovery & Digital Security"
 author: "AI-Tech Haven International"
 excerpt: "Once your account is successfully recovered, it's crucial to lock it down. Follow these 7 essential security steps to ensure you never lose access again."
 image: "/assets/blog-security-tips.jpg"

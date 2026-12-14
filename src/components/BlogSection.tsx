@@ -1,16 +1,17 @@
 import { Link } from "react-router-dom";
-import { blogPosts } from "@/data/blogPosts";
+import { blogPosts } from "virtual:blog-posts";
 import { ArrowRight } from "lucide-react";
 import ScrollReveal from "./ScrollReveal";
 
-// Category colour mapping for badge backgrounds
+// Category colour mapping for badge backgrounds — keyed to the 7 official content pillars
 const categoryColors: Record<string, string> = {
-  "Account Recovery": "bg-red-600",
-  "Smart Living": "bg-yellow-500 text-black",
-  "Technology Tips": "bg-cyan-600",
-  "Data Protection": "bg-green-600",
-  "Business Technology": "bg-purple-600",
-  "AI Trends": "bg-blue-600",
+  "Account Recovery & Digital Security":        "bg-red-600",
+  "Data Recovery & Digital Forensics":          "bg-slate-600",
+  "Computer Repair & IT Support":               "bg-blue-600",
+  "Professional Software & Productivity":       "bg-violet-600",
+  "Smart Living & Automation":                  "bg-yellow-500 text-black",
+  "AI Solutions & Business Automation":         "bg-cyan-600",
+  "Web, Networking & Technology Architecture":  "bg-green-600",
 };
 
 const getBadgeClass = (cat: string) =>
@@ -47,9 +48,9 @@ const BlogSection = () => (
                   loading="lazy"
                 />
                 <span
-                  className={`absolute left-3 top-3 rounded-md px-2.5 py-1 text-[10px] font-bold uppercase tracking-wider text-white ${getBadgeClass(post.category ?? "Account Recovery")}`}
+                  className={`absolute left-3 top-3 rounded-md px-2.5 py-1 text-[10px] font-bold uppercase tracking-wider text-white ${getBadgeClass(post.category ?? "Account Recovery & Digital Security")}`}
                 >
-                  {post.category ?? "Account Recovery"}
+                  {post.category ?? "Account Recovery & Digital Security"}
                 </span>
               </div>
               <div className="p-5">

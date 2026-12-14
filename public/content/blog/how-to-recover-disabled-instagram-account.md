@@ -1,7 +1,7 @@
 ---
 title: "How to Recover a Disabled Instagram Account After Wrong ID"
 date: "2026-03-15"
-category: "Account Recovery"
+category: "Account Recovery & Digital Security"
 author: "AI-Tech Haven International"
 excerpt: "Learn the exact steps to take when your Instagram account gets disabled and you've submitted the wrong ID. Recovery is still possible if you follow these guidelines."
 image: "/assets/blog-instagram-recovery.jpg"

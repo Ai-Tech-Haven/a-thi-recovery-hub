@@ -51,7 +51,7 @@ We offer a 50% deposit policy with a full refund guarantee if we can't recover y
     image: blogImg1,
     date: "2026-03-15",
     author: "A-THI Team",
-    category: "Account Recovery",
+    category: "Account Recovery & Digital Security",
   },
   {
     id: "2",
@@ -91,7 +91,7 @@ If your account has been suspended, don't panic. A-THI has a proven track record
     image: blogImg2,
     date: "2026-03-08",
     author: "A-THI Team",
-    category: "Security Tips",
+    category: "Account Recovery & Digital Security",
   },
   {
     id: "3",
@@ -134,6 +134,6 @@ Contact us anytime for security consultations.`,
     image: blogImg3,
     date: "2026-03-01",
     author: "A-THI Team",
-    category: "Security Tips",
+    category: "Account Recovery & Digital Security",
   },
 ];

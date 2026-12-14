@@ -1,7 +1,7 @@
 ---
 title: "Why Instagram Accounts Get Suspended and How to Prevent It"
 date: "2026-03-08"
-category: "Security Tips"
+category: "Account Recovery & Digital Security"
 author: "AI-Tech Haven International"
 excerpt: "Understand the common triggers that cause Instagram's automated systems to suspend accounts, and learn the best practices to keep your profile safe."
 image: "/assets/blog-instagram-suspended.jpg"
